@@ -3,10 +3,10 @@
    ======================================== */
 :root {
     /* Colors — Dark theme (default) */
-    --bg-primary: #0a0a0f;
-    --bg-secondary: #12121a;
-    --bg-card: #1a1a25;
-    --bg-card-hover: #22222f;
+    --bg-primary: #1e1e24;
+    --bg-secondary: #26262e;
+    --bg-card: #2e2e38;
+    --bg-card-hover: #383842;
     --bg-glass: rgba(255, 255, 255, 0.03);
     --border-subtle: rgba(255, 255, 255, 0.06);
     --border-card: rgba(255, 255, 255, 0.08);
@@ -124,7 +124,7 @@ img {
     left: 0;
     right: 0;
     height: var(--nav-height);
-    background: rgba(10, 10, 15, 0.8);
+    background: rgba(30, 30, 36, 0.85);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     border-bottom: 1px solid var(--border-subtle);
