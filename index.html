@@ -12,7 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
     <!-- Lucide Icons (CDN) -->
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.js" integrity="sha384-LtmWBcrD5iuFIR4sFphS8IiiaftkypL5dJzLKywbyd9ATLB7ZbPz3JYnI9nvXHkV" crossorigin="anonymous" defer></script>
 
     <!-- Styles -->
     <link rel="stylesheet" href="style.css">
@@ -25,13 +25,18 @@
             <a href="#" class="nav__logo">&lt;<span>GE</span>/&gt;</a>
 
             <ul class="nav__links" id="navLinks">
-                <li><a href="#about">À propos</a></li>
-                <li><a href="#projects">Projets</a></li>
-                <li><a href="#parcours">Parcours</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#about" data-i18n="nav.about">À propos</a></li>
+                <li><a href="#projects" data-i18n="nav.projects">Projets</a></li>
+                <li><a href="#parcours" data-i18n="nav.parcours">Parcours</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
 
             <div class="nav__actions">
+                <div class="lang-switcher" id="langSwitcher">
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                    <button class="lang-btn" data-lang="es">ES</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
                 <button class="theme-toggle" id="themeToggle" aria-label="Changer de thème">
                     <i data-lucide="moon"></i>
                 </button>
@@ -49,25 +54,26 @@
             <div class="hero__content">
                 <div class="hero__badge">
                     <span class="dot"></span>
-                    Disponible pour de nouveaux projets
+                    <span data-i18n="hero.badge">Disponible pour de nouveaux projets</span>
                 </div>
                 <h1 class="hero__title">
                     <span class="gradient">Guillaume Even</span>
                 </h1>
-                <p class="hero__subtitle">
+                <p class="hero__subtitle" data-i18n="hero.subtitle">
                     Développeur Full Stack passionné, je conçois des applications web modernes
                     et des solutions sur-mesure avec rigueur et créativité.
                 </p>
                 <div class="hero__cta">
                     <a href="#projects" class="btn btn--primary">
                         <i data-lucide="folder-open"></i>
-                        Voir mes projets
+                        <span data-i18n="hero.cta.projects">Voir mes projets</span>
                     </a>
                     <a href="#contact" class="btn btn--outline">
                         <i data-lucide="send"></i>
-                        Me contacter
+                        <span data-i18n="hero.cta.contact">Me contacter</span>
                     </a>
                 </div>
+                <!-- Le bouton original animé a été retiré à la demande de l'utilisateur -->
             </div>
 
             <div class="hero__visual">
@@ -79,22 +85,22 @@
                             <div class="hero__card-role">Full Stack Developer</div>
                             <div class="hero__card-location">
                                 <i data-lucide="map-pin" style="width:12px;height:12px"></i>
-                                Granada, Spain
+                                <span data-i18n="hero.card.location">Granada, Espagne</span>
                             </div>
                         </div>
                     </div>
                     <div class="hero__stats">
                         <div class="hero__stat">
                             <div class="hero__stat-value">4+</div>
-                            <div class="hero__stat-label">Ans de dev</div>
+                            <div class="hero__stat-label" data-i18n="hero.stats.years">Ans de dev</div>
                         </div>
                         <div class="hero__stat">
-                            <div class="hero__stat-value">10+</div>
-                            <div class="hero__stat-label">Projets</div>
+                            <div class="hero__stat-value">4+</div>
+                            <div class="hero__stat-label" data-i18n="hero.stats.projects">Projets</div>
                         </div>
                         <div class="hero__stat">
                             <div class="hero__stat-value">3</div>
-                            <div class="hero__stat-label">Langues</div>
+                            <div class="hero__stat-label" data-i18n="hero.stats.languages">Langues</div>
                         </div>
                     </div>
                     <div class="hero__techs">
@@ -118,26 +124,26 @@
             <div class="section__header reveal">
                 <div class="section__label">
                     <i data-lucide="user" style="width:16px;height:16px"></i>
-                    À propos
+                    <span data-i18n="about.label">À propos</span>
                 </div>
-                <h2 class="section__title">Qui suis-je ?</h2>
-                <p class="section__desc">Passionné, créatif et engagé — un développeur avec un parcours humain riche.</p>
+                <h2 class="section__title" data-i18n="about.title">Qui suis-je ?</h2>
+                <p class="section__desc" data-i18n="about.desc">Passionné, créatif et engagé — un développeur avec un parcours humain riche.</p>
             </div>
 
             <div class="about__grid">
                 <div class="about__text reveal">
-                    <p>
+                    <p data-i18n="about.p1">
                         Passionné et toujours impliqué avec exigence dans les projets que j'entreprends,
                         je m'appuie sur une expérience technique solide et un goût prononcé pour la résolution
                         de problèmes.
                     </p>
-                    <p>
+                    <p data-i18n="about.p2">
                         Créatif, curieux et épanoui dans un contexte coopératif, je cherche constamment
                         à apprendre et à m'améliorer. Mon parcours atypique — de l'animation socio-culturelle
                         au développement web — m'a doté d'une forte capacité d'adaptation, de gestion de projet
                         et d'un sens aigu du travail en équipe.
                     </p>
-                    <p>
+                    <p data-i18n="about.p3">
                         Actuellement en Master Programmation et Développement d'Applications,
                         je continue de me former tout en développant des projets freelance.
                     </p>
@@ -145,18 +151,18 @@
                     <div class="about__languages reveal-stagger">
                         <div class="about__lang">
                             <span class="about__lang-flag">🇫🇷</span>
-                            <span class="about__lang-name">Français</span>
-                            <span class="about__lang-level">Natif</span>
+                            <span class="about__lang-name" data-i18n="about.lang.fr_name">Français</span>
+                            <span class="about__lang-level" data-i18n="about.lang.native">Natif</span>
                         </div>
                         <div class="about__lang">
                             <span class="about__lang-flag">🇪🇸</span>
-                            <span class="about__lang-name">Espagnol</span>
-                            <span class="about__lang-level">Avancé</span>
+                            <span class="about__lang-name" data-i18n="about.lang.es_name">Espagnol</span>
+                            <span class="about__lang-level" data-i18n="about.lang.advanced">Avancé</span>
                         </div>
                         <div class="about__lang">
                             <span class="about__lang-flag">🇬🇧</span>
-                            <span class="about__lang-name">Anglais</span>
-                            <span class="about__lang-level">Intermédiaire+</span>
+                            <span class="about__lang-name" data-i18n="about.lang.en_name">Anglais</span>
+                            <span class="about__lang-level" data-i18n="about.lang.intermediate">Intermédiaire+</span>
                         </div>
                     </div>
                 </div>
@@ -165,7 +171,7 @@
                     <div class="skill-card">
                         <div class="skill-card__title">
                             <i data-lucide="code-2"></i>
-                            Langages
+                            <span data-i18n="skills.languages">Langages</span>
                         </div>
                         <div class="skill-card__tags">
                             <span class="skill-card__tag">PHP</span>
@@ -178,7 +184,7 @@
                     <div class="skill-card">
                         <div class="skill-card__title">
                             <i data-lucide="globe"></i>
-                            Web
+                            <span data-i18n="skills.web">Web</span>
                         </div>
                         <div class="skill-card__tags">
                             <span class="skill-card__tag">HTML5</span>
@@ -190,7 +196,7 @@
                     <div class="skill-card">
                         <div class="skill-card__title">
                             <i data-lucide="layers"></i>
-                            Frameworks
+                            <span data-i18n="skills.frameworks">Frameworks</span>
                         </div>
                         <div class="skill-card__tags">
                             <span class="skill-card__tag">Django</span>
@@ -201,7 +207,7 @@
                     <div class="skill-card">
                         <div class="skill-card__title">
                             <i data-lucide="blocks"></i>
-                            CMS
+                            <span data-i18n="skills.cms">CMS</span>
                         </div>
                         <div class="skill-card__tags">
                             <span class="skill-card__tag">WordPress</span>
@@ -212,7 +218,7 @@
                     <div class="skill-card">
                         <div class="skill-card__title">
                             <i data-lucide="container"></i>
-                            DevOps
+                            <span data-i18n="skills.devops">DevOps</span>
                         </div>
                         <div class="skill-card__tags">
                             <span class="skill-card__tag">Docker</span>
@@ -224,7 +230,7 @@
                     <div class="skill-card">
                         <div class="skill-card__title">
                             <i data-lucide="workflow"></i>
-                            Méthodes
+                            <span data-i18n="skills.methods">Méthodes</span>
                         </div>
                         <div class="skill-card__tags">
                             <span class="skill-card__tag">Agile</span>
@@ -244,17 +250,17 @@
             <div class="section__header reveal">
                 <div class="section__label">
                     <i data-lucide="rocket" style="width:16px;height:16px"></i>
-                    Projets
+                    <span data-i18n="projects.label">Projets</span>
                 </div>
-                <h2 class="section__title">Mes réalisations</h2>
-                <p class="section__desc">Une sélection de projets représentatifs de mon savoir-faire.</p>
+                <h2 class="section__title" data-i18n="projects.title">Mes réalisations</h2>
+                <p class="section__desc" data-i18n="projects.desc">Une sélection de projets représentatifs de mon savoir-faire.</p>
             </div>
 
             <div class="projects__filters reveal">
-                <button class="filter-btn active" data-filter="all">Tous</button>
-                <button class="filter-btn" data-filter="front">Front-end</button>
-                <button class="filter-btn" data-filter="back">Back-end</button>
-                <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+                <button class="filter-btn active" data-filter="all" data-i18n="projects.filter.all">Tous</button>
+                <button class="filter-btn" data-filter="front" data-i18n="projects.filter.front">Front-end</button>
+                <button class="filter-btn" data-filter="back" data-i18n="projects.filter.back">Back-end</button>
+                <button class="filter-btn" data-filter="fullstack" data-i18n="projects.filter.fullstack">Fullstack</button>
             </div>
 
             <div class="projects__grid reveal-stagger">
@@ -267,7 +273,7 @@
                     </div>
                     <div class="project-card__body">
                         <h3 class="project-card__title">Majie.org</h3>
-                        <p class="project-card__desc">
+                        <p class="project-card__desc" data-i18n="projects.majie.desc">
                             Site WordPress personnalisé pour une association d'aide aux mineurs étrangers isolés.
                             Thème custom, design sur-mesure et déploiement complet.
                         </p>
@@ -279,9 +285,9 @@
                             <span class="project-card__tech">JavaScript</span>
                         </div>
                         <div class="project-card__links">
-                            <a href="https://majie.org" target="_blank" class="project-card__link">
+                            <a href="https://majie.org" target="_blank" rel="noopener noreferrer" class="project-card__link">
                                 <i data-lucide="external-link"></i>
-                                Voir le site
+                                <span data-i18n="projects.visit_link">Voir le site</span>
                             </a>
                         </div>
                     </div>
@@ -294,8 +300,8 @@
                         <span class="project-card__category project-card__category--fullstack">Fullstack</span>
                     </div>
                     <div class="project-card__body">
-                        <h3 class="project-card__title">Application Archéologie</h3>
-                        <p class="project-card__desc">
+                        <h3 class="project-card__title" data-i18n="projects.archeo.title">Application Archéologie</h3>
+                        <p class="project-card__desc" data-i18n="projects.archeo.desc">
                             Application web Django pour l'archivage et la valorisation de ressources
                             de fouilles archéologiques. API REST et interface utilisateur.
                         </p>
@@ -306,43 +312,14 @@
                             <span class="project-card__tech">PostgreSQL</span>
                         </div>
                         <div class="project-card__links">
-                            <a href="https://github.com/GuillaumeEven" target="_blank" class="project-card__link">
+                            <a href="https://github.com/GuillaumeEven" target="_blank" rel="noopener noreferrer" class="project-card__link">
                                 <i data-lucide="github"></i>
-                                Code source
+                                <span data-i18n="projects.source_link">Code source</span>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Projet: Portfolio Angular -->
-                <div class="project-card" data-category="front">
-                    <div class="project-card__image">
-                        <span class="project-card__image-placeholder">💼</span>
-                        <span class="project-card__category project-card__category--front">Front-end</span>
-                    </div>
-                    <div class="project-card__body">
-                        <h3 class="project-card__title">Portfolio v1 — Angular</h3>
-                        <p class="project-card__desc">
-                            Première version de mon portfolio développée avec Angular 19.
-                            SPA avec animations, thème sombre/clair et design responsive.
-                        </p>
-                        <div class="project-card__stack">
-                            <span class="project-card__tech">Angular 19</span>
-                            <span class="project-card__tech">TypeScript</span>
-                            <span class="project-card__tech">SCSS</span>
-                        </div>
-                        <div class="project-card__links">
-                            <a href="https://evendev.net" target="_blank" class="project-card__link">
-                                <i data-lucide="external-link"></i>
-                                Voir le site
-                            </a>
-                            <a href="https://github.com/GuillaumeEven" target="_blank" class="project-card__link">
-                                <i data-lucide="github"></i>
-                                Code source
-                            </a>
-                        </div>
-                    </div>
-                </div>
 
                 <!-- Projet: Sites WordPress agence -->
                 <div class="project-card" data-category="fullstack">
@@ -351,8 +328,8 @@
                         <span class="project-card__category project-card__category--fullstack">Fullstack</span>
                     </div>
                     <div class="project-card__body">
-                        <h3 class="project-card__title">Projets Agence 36Pixels</h3>
-                        <p class="project-card__desc">
+                        <h3 class="project-card__title" data-i18n="projects.agence.title">Projets Agence 36Pixels</h3>
+                        <p class="project-card__desc" data-i18n="projects.agence.desc">
                             Création et maintenance de sites WordPress pour des clients comme
                             Freelance.com, Nutrilien et Viltier. Thèmes custom, WooCommerce, CI/CD.
                         </p>
@@ -369,15 +346,15 @@
                     </div>
                 </div>
 
-                <!-- Projet: Portfolio v2 (celui-ci) -->
+                <!-- Projet: Portfolio (celui-ci) -->
                 <div class="project-card" data-category="front">
                     <div class="project-card__image">
                         <span class="project-card__image-placeholder">✨</span>
                         <span class="project-card__category project-card__category--front">Front-end</span>
                     </div>
                     <div class="project-card__body">
-                        <h3 class="project-card__title">Portfolio v2 — Vanilla</h3>
-                        <p class="project-card__desc">
+                        <h3 class="project-card__title">Portfolio — Vanilla</h3>
+                        <p class="project-card__desc" data-i18n="projects.portfolio2.desc">
                             Ce portfolio ! HTML, CSS et JS vanilla. Zéro framework, design moderne,
                             performances optimales et accessibilité.
                         </p>
@@ -387,9 +364,9 @@
                             <span class="project-card__tech">JavaScript</span>
                         </div>
                         <div class="project-card__links">
-                            <a href="https://github.com/GuillaumeEven" target="_blank" class="project-card__link">
+                            <a href="https://github.com/GuillaumeEven" target="_blank" rel="noopener noreferrer" class="project-card__link">
                                 <i data-lucide="github"></i>
-                                Code source
+                                <span data-i18n="projects.source_link">Code source</span>
                             </a>
                         </div>
                     </div>
@@ -405,16 +382,16 @@
             <div class="section__header reveal">
                 <div class="section__label">
                     <i data-lucide="route" style="width:16px;height:16px"></i>
-                    Parcours
+                    <span data-i18n="parcours.label">Parcours</span>
                 </div>
-                <h2 class="section__title">Expérience & Formation</h2>
-                <p class="section__desc">Un parcours riche, de l'animation socio-culturelle au développement web.</p>
+                <h2 class="section__title" data-i18n="parcours.title">Expérience & Formation</h2>
+                <p class="section__desc" data-i18n="parcours.desc">Un parcours riche, de l'animation socio-culturelle au développement web.</p>
             </div>
 
             <div class="parcours__tabs reveal">
-                <button class="tab-btn active" data-tab="experience">💼 Expérience</button>
-                <button class="tab-btn" data-tab="education">🎓 Formation</button>
-                <button class="tab-btn" data-tab="volunteering">🤝 Bénévolat</button>
+                <button class="tab-btn active" data-tab="experience" data-i18n="parcours.tab.experience">💼 Expérience</button>
+                <button class="tab-btn" data-tab="education" data-i18n="parcours.tab.education">🎓 Formation</button>
+                <button class="tab-btn" data-tab="volunteering" data-i18n="parcours.tab.volunteering">🤝 Bénévolat</button>
             </div>
 
             <!-- Tab: Expérience -->
@@ -422,9 +399,9 @@
                 <div class="timeline reveal">
                     <div class="timeline__item">
                         <div class="timeline__date">Juin 2024 — Présent</div>
-                        <div class="timeline__title">Développeur Freelance</div>
-                        <div class="timeline__company">Indépendant</div>
-                        <div class="timeline__desc">
+                        <div class="timeline__title" data-i18n="parcours.exp1.title">Développeur Freelance</div>
+                        <div class="timeline__company" data-i18n="parcours.exp1.company">Indépendant</div>
+                        <div class="timeline__desc" data-i18n-html="parcours.exp1.items">
                             <ul>
                                 <li>Gestion relation client et livraison de solutions web sur-mesure</li>
                                 <li>Site WordPress custom pour l'association Majie</li>
@@ -441,9 +418,9 @@
 
                     <div class="timeline__item">
                         <div class="timeline__date">Déc. 2021 — Déc. 2022</div>
-                        <div class="timeline__title">Développeur Web</div>
-                        <div class="timeline__company">Agence Web 36Pixels — Noisy-le-Grand (télétravail)</div>
-                        <div class="timeline__desc">
+                        <div class="timeline__title" data-i18n="parcours.exp2.title">Développeur Web</div>
+                        <div class="timeline__company" data-i18n="parcours.exp2.company">Agence Web 36Pixels — Noisy-le-Grand (télétravail)</div>
+                        <div class="timeline__desc" data-i18n-html="parcours.exp2.items">
                             <ul>
                                 <li>Gestion WordPress : installation, maintenance et déploiement de multiples sites</li>
                                 <li>Développement custom : thèmes personnalisés, templates PHP, hooks et JS/SCSS</li>
@@ -460,9 +437,9 @@
 
                     <div class="timeline__item">
                         <div class="timeline__date">Juil. 2012 — Déc. 2019</div>
-                        <div class="timeline__title">Chef de projet</div>
-                        <div class="timeline__company">Centre socio-culturel Tempo — Blain</div>
-                        <div class="timeline__desc">
+                        <div class="timeline__title" data-i18n="parcours.exp3.title">Chef de projet</div>
+                        <div class="timeline__company" data-i18n="parcours.exp3.company">Centre socio-culturel Tempo — Blain</div>
+                        <div class="timeline__desc" data-i18n-html="parcours.exp3.items">
                             <ul>
                                 <li>Gestion de projet sur la fracture numérique</li>
                                 <li>Création d'un mini-FabLab : imprimantes 3D, découpeuses numériques</li>
@@ -479,9 +456,9 @@
 
                     <div class="timeline__item">
                         <div class="timeline__date">Juin 2006 — Déc. 2012</div>
-                        <div class="timeline__title">Animateur socio-culturel</div>
-                        <div class="timeline__company">Diverses structures — Bordeaux</div>
-                        <div class="timeline__desc">
+                        <div class="timeline__title" data-i18n="parcours.exp4.title">Animateur socio-culturel</div>
+                        <div class="timeline__company" data-i18n="parcours.exp4.company">Diverses structures — Bordeaux</div>
+                        <div class="timeline__desc" data-i18n-html="parcours.exp4.items">
                             <ul>
                                 <li>Conception de projets pédagogiques</li>
                                 <li>Gestion et formation d'équipes</li>
@@ -497,20 +474,20 @@
                 <div class="timeline reveal">
                     <div class="timeline__item">
                         <div class="timeline__date">Oct. 2025 — En cours</div>
-                        <div class="timeline__title">Master Programmation et Développement d'Applications</div>
+                        <div class="timeline__title" data-i18n="parcours.edu1.title">Master Programmation et Développement d'Applications</div>
                         <div class="timeline__company">EDIAE</div>
                     </div>
                     <div class="timeline__item">
                         <div class="timeline__date">2023 — 2024</div>
-                        <div class="timeline__title">Développement d'Applications</div>
+                        <div class="timeline__title" data-i18n="parcours.edu2.title">Développement d'Applications</div>
                         <div class="timeline__company">OpenClassrooms</div>
-                        <div class="timeline__desc">Développement d'Applications Web (niveau EQF 6)</div>
+                        <div class="timeline__desc" data-i18n="parcours.edu2.desc">Développement d'Applications Web (niveau EQF 6)</div>
                     </div>
                     <div class="timeline__item">
                         <div class="timeline__date">2014 — 2015</div>
                         <div class="timeline__title">DEJEPS</div>
                         <div class="timeline__company">Ceméa Pays de La Loire</div>
-                        <div class="timeline__desc">Développement de projets & Management (niveau EQF 5)</div>
+                        <div class="timeline__desc" data-i18n="parcours.edu3.desc">Développement de projets & Management (niveau EQF 5)</div>
                     </div>
                 </div>
             </div>
@@ -520,26 +497,26 @@
                 <div class="timeline reveal">
                     <div class="timeline__item">
                         <div class="timeline__date">Mai 2023 — Déc. 2023</div>
-                        <div class="timeline__title">Animation d'ateliers numériques</div>
-                        <div class="timeline__company">Casal Marianao — Sant Boi de Llobregat, Espagne</div>
-                        <div class="timeline__desc">
+                        <div class="timeline__title" data-i18n="parcours.vol1.title">Animation d'ateliers numériques</div>
+                        <div class="timeline__company" data-i18n="parcours.vol1.company">Casal Marianao — Sant Boi de Llobregat, Espagne</div>
+                        <div class="timeline__desc" data-i18n="parcours.vol1.desc">
                             Conception et animation de cours d'informatique pour seniors :
                             droits d'accès au numérique, accompagnement smartphone, développement de la littératie numérique.
                         </div>
                     </div>
                     <div class="timeline__item">
                         <div class="timeline__date">Avr. 2008 — Déc. 2019</div>
-                        <div class="timeline__title">Formation d'animateurs</div>
+                        <div class="timeline__title" data-i18n="parcours.vol2.title">Formation d'animateurs</div>
                         <div class="timeline__company">Francas Aquitaine & Ceméas — Bordeaux & Nantes</div>
-                        <div class="timeline__desc">
+                        <div class="timeline__desc" data-i18n="parcours.vol2.desc">
                             Animation de formations dans le cadre des cursus BAFA, BAFD, BPJEPS et DEJEPS.
                         </div>
                     </div>
                     <div class="timeline__item">
                         <div class="timeline__date">Oct. 2007 — Oct. 2011</div>
-                        <div class="timeline__title">Accompagnement de jeunes en solidarité internationale</div>
+                        <div class="timeline__title" data-i18n="parcours.vol3.title">Accompagnement de jeunes en solidarité internationale</div>
                         <div class="timeline__company">Association Cool'eurs du Monde — Cenon</div>
-                        <div class="timeline__desc">
+                        <div class="timeline__desc" data-i18n-html="parcours.vol3.items">
                             <ul>
                                 <li>Participation au Conseil d'Administration</li>
                                 <li>Préparation de groupes de jeunes de 16 à 25 ans au départ</li>
@@ -559,15 +536,15 @@
             <div class="section__header reveal">
                 <div class="section__label">
                     <i data-lucide="mail" style="width:16px;height:16px"></i>
-                    Contact
+                    <span data-i18n="contact.label">Contact</span>
                 </div>
-                <h2 class="section__title">Travaillons ensemble</h2>
-                <p class="section__desc">Un projet en tête ? Discutons-en.</p>
+                <h2 class="section__title" data-i18n="contact.title">Travaillons ensemble</h2>
+                <p class="section__desc" data-i18n="contact.desc">Un projet en tête ? Discutons-en.</p>
             </div>
 
             <div class="contact__grid">
                 <div class="contact__info reveal">
-                    <p class="contact__text">
+                    <p class="contact__text" data-i18n="contact.text">
                         Disponible pour des missions freelance, des collaborations ou simplement
                         pour échanger autour d'un projet. N'hésitez pas à me contacter !
                     </p>
@@ -589,7 +566,7 @@
                             <i data-lucide="phone"></i>
                         </div>
                         <div>
-                            <div class="contact__item-label">Téléphone</div>
+                            <div class="contact__item-label" data-i18n="contact.phone">Téléphone</div>
                             <div class="contact__item-value">+34 633 922 975</div>
                         </div>
                     </div>
@@ -599,24 +576,24 @@
                             <i data-lucide="map-pin"></i>
                         </div>
                         <div>
-                            <div class="contact__item-label">Localisation</div>
-                            <div class="contact__item-value">Granada, Espagne</div>
+                            <div class="contact__item-label" data-i18n="contact.location.label">Localisation</div>
+                            <div class="contact__item-value" data-i18n="contact.location.value">Granada, Espagne</div>
                         </div>
                     </div>
 
                     <div class="contact__social">
-                        <a href="https://www.linkedin.com/in/guillaume-even-dev" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <a href="https://www.linkedin.com/in/guillaume-even-dev" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
                             <i data-lucide="linkedin"></i>
                         </a>
-                        <a href="https://github.com/GuillaumeEven" target="_blank" class="social-link" aria-label="GitHub">
+                        <a href="https://github.com/GuillaumeEven" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
                             <i data-lucide="github"></i>
                         </a>
                     </div>
                 </div>
 
                 <div class="contact__cta-card reveal">
-                    <h3 class="contact__cta-title">Démarrons un projet 🚀</h3>
-                    <p class="contact__cta-desc">
+                    <h3 class="contact__cta-title" data-i18n="contact.cta.title">Démarrons un projet 🚀</h3>
+                    <p class="contact__cta-desc" data-i18n="contact.cta.desc">
                         Je suis ouvert aux opportunités freelance et aux collaborations.
                         Envoyez-moi un email et je vous répondrai rapidement.
                     </p>
@@ -624,12 +601,12 @@
                     <br>
                     <a href="mailto:guillaume@evendev.net" class="btn btn--primary">
                         <i data-lucide="send"></i>
-                        Envoyer un email
+                        <span data-i18n="contact.cta.email">Envoyer un email</span>
                     </a>
                     <div style="margin-top: 1.5rem;">
-                        <a href="files/geven_cv_en.pdf" target="_blank" class="btn btn--outline">
+                        <a href="src/files/cv_fr.pdf" data-cv-href target="_blank" rel="noopener noreferrer" class="btn btn--outline">
                             <i data-lucide="file-text"></i>
-                            Télécharger mon CV
+                            <span data-i18n="contact.cta.cv">Télécharger mon CV</span>
                         </a>
                     </div>
                 </div>
@@ -639,12 +616,13 @@
 
     <!-- ======== FOOTER ======== -->
     <footer class="footer">
-        <p class="footer__text">
-            © 2026 Guillaume Even — Construit avec <span class="heart">❤</span> en vanilla HTML, CSS & JS
+        <p class="footer__text" data-i18n-html="footer.text">
+            © 2026 Guillaume Even — Construit avec <span class="heart">❤</span> en vanilla HTML, CSS &amp; JS
         </p>
     </footer>
 
     <!-- ======== SCRIPTS ======== -->
+    <script src="src/i18n.js" defer></script>
     <script src="main.js" defer></script>
 </body>
 </html>

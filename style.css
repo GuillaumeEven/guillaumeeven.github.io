@@ -98,6 +98,12 @@ body {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
+    transition: background 0.4s cubic-bezier(.4,0,.2,1), color 0.4s cubic-bezier(.4,0,.2,1);
+}
+
+/* Transition sur les principaux éléments pour un switch dark/light fluide */
+html, .nav, .nav__inner, .nav__links, .project-card, .timeline, section, header, footer {
+    transition: background 0.4s cubic-bezier(.4,0,.2,1), color 0.4s cubic-bezier(.4,0,.2,1), border-color 0.4s cubic-bezier(.4,0,.2,1);
 }
 
 a {
@@ -203,6 +209,40 @@ img {
     display: flex;
     align-items: center;
     gap: 0.75rem;
+}
+
+/* Language switcher */
+.lang-switcher {
+    display: flex;
+    align-items: center;
+    gap: 0.15rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-card);
+    border-radius: 100px;
+    padding: 0.2rem 0.3rem;
+}
+
+.lang-btn {
+    background: none;
+    border: none;
+    border-radius: 100px;
+    padding: 0.2rem 0.55rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    font-family: var(--font-mono);
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    letter-spacing: 0.05em;
+}
+
+.lang-btn:hover {
+    color: var(--text-primary);
+}
+
+.lang-btn.active {
+    background: var(--accent);
+    color: #fff;
 }
 
 .theme-toggle {
