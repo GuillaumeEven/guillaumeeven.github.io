@@ -95,22 +95,19 @@
                             <div class="hero__stat-label" data-i18n="hero.stats.years">Ans de dev</div>
                         </div>
                         <div class="hero__stat">
-                            <div class="hero__stat-value">4+</div>
-                            <div class="hero__stat-label" data-i18n="hero.stats.projects">Projets</div>
-                        </div>
-                        <div class="hero__stat">
                             <div class="hero__stat-value">3</div>
                             <div class="hero__stat-label" data-i18n="hero.stats.languages">Langues</div>
                         </div>
                     </div>
                     <div class="hero__techs">
-                        <span class="hero__tech">Python</span>
-                        <span class="hero__tech">Django</span>
-                        <span class="hero__tech">PHP</span>
-                        <span class="hero__tech">WordPress</span>
-                        <span class="hero__tech">JavaScript</span>
-                        <span class="hero__tech">Java</span>
-                        <span class="hero__tech">Spring Boot</span>
+                        <span class="hero__tech hero__tech--primary">Angular</span>
+                        <span class="hero__tech hero__tech--primary">Spring Boot</span>
+                        <span class="hero__tech hero__tech--primary">Java</span>
+                        <span class="hero__tech hero__tech--primary">JavaScript</span>
+                        <span class="hero__tech hero__tech--muted">Python</span>
+                        <span class="hero__tech hero__tech--muted">Django</span>
+                        <span class="hero__tech hero__tech--muted">PHP</span>
+                        <span class="hero__tech hero__tech--muted">WordPress</span>
                         <span class="hero__tech">Docker</span>
                     </div>
                 </div>
@@ -239,6 +236,18 @@
                             <span class="skill-card__tag">Mobile First</span>
                         </div>
                     </div>
+                    <div class="skill-card">
+                        <div class="skill-card__title">
+                            <i data-lucide="bot"></i>
+                            <span data-i18n="skills.ai">IA & Outils</span>
+                        </div>
+                        <div class="skill-card__tags">
+                            <span class="skill-card__tag">GitHub Copilot</span>
+                            <span class="skill-card__tag">Cursor</span>
+                            <span class="skill-card__tag">Claude</span>
+                            <span class="skill-card__tag">BMad</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -258,18 +267,19 @@
 
             <div class="projects__filters reveal">
                 <button class="filter-btn active" data-filter="all" data-i18n="projects.filter.all">Tous</button>
-                <button class="filter-btn" data-filter="front" data-i18n="projects.filter.front">Front-end</button>
-                <button class="filter-btn" data-filter="back" data-i18n="projects.filter.back">Back-end</button>
-                <button class="filter-btn" data-filter="fullstack" data-i18n="projects.filter.fullstack">Fullstack</button>
+                <button class="filter-btn" data-filter="wordpress" data-i18n="projects.filter.wordpress">WordPress</button>
+                <button class="filter-btn" data-filter="django" data-i18n="projects.filter.django">Django / Python</button>
+                <button class="filter-btn" data-filter="client" data-i18n="projects.filter.client">Projets clients</button>
+                <button class="filter-btn" data-filter="training" data-i18n="projects.filter.training">Formation</button>
             </div>
 
             <div class="projects__grid reveal-stagger">
 
                 <!-- Projet: majie.org -->
-                <div class="project-card" data-category="fullstack">
+                <div class="project-card" data-category="wordpress client">
                     <div class="project-card__image">
-                        <span class="project-card__image-placeholder">🌐</span>
-                        <span class="project-card__category project-card__category--fullstack">Fullstack</span>
+                        <img src="src/images/majie.png" alt="Aperçu du site Majie.org" class="project-card__img" loading="lazy">
+                        <span class="project-card__category project-card__category--fullstack">WordPress</span>
                     </div>
                     <div class="project-card__body">
                         <h3 class="project-card__title">Majie.org</h3>
@@ -294,10 +304,10 @@
                 </div>
 
                 <!-- Projet: Application archéologie -->
-                <div class="project-card" data-category="fullstack">
+                <div class="project-card" data-category="django training">
                     <div class="project-card__image">
-                        <span class="project-card__image-placeholder">🏛️</span>
-                        <span class="project-card__category project-card__category--fullstack">Fullstack</span>
+                        <img src="src/images/failaka.png" alt="Aperçu de l'application archéologie Failaka" class="project-card__img" loading="lazy">
+                        <span class="project-card__category project-card__category--back">Django</span>
                     </div>
                     <div class="project-card__body">
                         <h3 class="project-card__title" data-i18n="projects.archeo.title">Application Archéologie</h3>
@@ -312,7 +322,7 @@
                             <span class="project-card__tech">PostgreSQL</span>
                         </div>
                         <div class="project-card__links">
-                            <a href="https://github.com/GuillaumeEven" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                            <a href="https://github.com/GuillaumeEven/failaka" target="_blank" rel="noopener noreferrer" class="project-card__link">
                                 <i data-lucide="github"></i>
                                 <span data-i18n="projects.source_link">Code source</span>
                             </a>
@@ -322,10 +332,10 @@
 
 
                 <!-- Projet: Sites WordPress agence -->
-                <div class="project-card" data-category="fullstack">
+                <div class="project-card" data-category="wordpress client">
                     <div class="project-card__image">
-                        <span class="project-card__image-placeholder">🏢</span>
-                        <span class="project-card__category project-card__category--fullstack">Fullstack</span>
+                        <img src="src/images/36pixels.jpg" alt="Aperçu des projets agence 36Pixels" class="project-card__img" loading="lazy">
+                        <span class="project-card__category project-card__category--fullstack">WordPress</span>
                     </div>
                     <div class="project-card__body">
                         <h3 class="project-card__title" data-i18n="projects.agence.title">Projets Agence 36Pixels</h3>
@@ -346,25 +356,24 @@
                     </div>
                 </div>
 
-                <!-- Projet: Portfolio (celui-ci) -->
-                <div class="project-card" data-category="front">
+                <!-- Projet: LitRevu -->
+                <div class="project-card" data-category="django training">
                     <div class="project-card__image">
-                        <span class="project-card__image-placeholder">✨</span>
-                        <span class="project-card__category project-card__category--front">Front-end</span>
+                        <img src="src/images/litrevu.png" alt="Aperçu de LitRevu" class="project-card__img" loading="lazy">
+                        <span class="project-card__category project-card__category--back">Django</span>
                     </div>
                     <div class="project-card__body">
-                        <h3 class="project-card__title">Portfolio — Vanilla</h3>
-                        <p class="project-card__desc" data-i18n="projects.portfolio2.desc">
-                            Ce portfolio ! HTML, CSS et JS vanilla. Zéro framework, design moderne,
-                            performances optimales et accessibilité.
+                        <h3 class="project-card__title">LitRevu</h3>
+                        <p class="project-card__desc" data-i18n="projects.litrevu.desc">
+                            Réseau social dédié aux recommandations de livres, développé en formation.
                         </p>
                         <div class="project-card__stack">
-                            <span class="project-card__tech">HTML5</span>
-                            <span class="project-card__tech">CSS3</span>
-                            <span class="project-card__tech">JavaScript</span>
+                            <span class="project-card__tech">Python</span>
+                            <span class="project-card__tech">Django</span>
+                            <span class="project-card__tech">SQLite</span>
                         </div>
                         <div class="project-card__links">
-                            <a href="https://github.com/GuillaumeEven" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                            <a href="https://github.com/GuillaumeEven/litRevu" target="_blank" rel="noopener noreferrer" class="project-card__link">
                                 <i data-lucide="github"></i>
                                 <span data-i18n="projects.source_link">Code source</span>
                             </a>
@@ -476,6 +485,14 @@
                         <div class="timeline__date">Oct. 2025 — En cours</div>
                         <div class="timeline__title" data-i18n="parcours.edu1.title">Master Programmation et Développement d'Applications</div>
                         <div class="timeline__company">EDIAE</div>
+                        <div class="timeline__desc" data-i18n="parcours.edu1.desc">Formation axée sur le développement fullstack moderne : Angular, Spring Boot, TDD en Java, méthodologie Agile et intégration des agents IA dans le workflow de développement.</div>
+                        <div class="timeline__tags">
+                            <span class="timeline__tag">Angular</span>
+                            <span class="timeline__tag">Spring Boot</span>
+                            <span class="timeline__tag">TDD Java</span>
+                            <span class="timeline__tag">Agile</span>
+                            <span class="timeline__tag">Agents IA</span>
+                        </div>
                     </div>
                     <div class="timeline__item">
                         <div class="timeline__date">2023 — 2024</div>

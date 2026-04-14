@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const filter = btn.dataset.filter;
             projectCards.forEach(card => {
-                if (filter === 'all' || card.dataset.category === filter) {
+                if (filter === 'all' || card.dataset.category.split(' ').includes(filter)) {
                     card.dataset.visible = 'true';
                     card.style.display = '';
                 } else {

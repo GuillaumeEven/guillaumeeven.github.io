@@ -44,7 +44,8 @@ const TRANSLATIONS = {
             frameworks: "Frameworks",
             cms: "CMS",
             devops: "DevOps",
-            methods: "Méthodes"
+            methods: "Méthodes",
+            ai: "IA & Outils"
         },
         projects: {
             label: "Projets",
@@ -52,9 +53,10 @@ const TRANSLATIONS = {
             desc: "Une sélection de projets représentatifs de mon savoir-faire.",
             filter: {
                 all: "Tous",
-                front: "Front-end",
-                back: "Back-end",
-                fullstack: "Fullstack"
+                wordpress: "WordPress",
+                django: "Django / Python",
+                client: "Projets clients",
+                training: "Formation"
             },
             visit_link: "Voir le site",
             source_link: "Code source",
@@ -69,8 +71,8 @@ const TRANSLATIONS = {
                 title: "Projets Agence 36Pixels",
                 desc: "Création et maintenance de sites WordPress pour des clients comme Freelance.com, Nutrilien et Viltier. Thèmes custom, WooCommerce, CI/CD."
             },
-            portfolio2: {
-                desc: "Ce portfolio ! HTML, CSS et JS vanilla. Zéro framework, design moderne, performances optimales et accessibilité."
+            litrevu: {
+                desc: "Réseau social dédié aux recommandations de livres, développé en formation. Critiques, demandes de critiques et abonnements."
             }
         },
         parcours: {
@@ -102,7 +104,7 @@ const TRANSLATIONS = {
                 company: "Diverses structures — Bordeaux",
                 items: "<ul><li>Conception de projets pédagogiques</li><li>Gestion et formation d'équipes</li><li>Animation d'activités éducatives</li></ul>"
             },
-            edu1: { title: "Master Programmation et Développement d'Applications" },
+            edu1: { title: "Master Programmation et Développement d'Applications", desc: "Formation axée sur le développement fullstack moderne : Angular, Spring Boot, TDD en Java, méthodologie Agile et intégration des agents IA dans le workflow de développement." },
             edu2: {
                 title: "Développement d'Applications",
                 desc: "Développement d'Applications Web (niveau EQF 6)"
@@ -124,17 +126,17 @@ const TRANSLATIONS = {
         },
         contact: {
             label: "Contact",
-            title: "Travaillons ensemble",
-            desc: "Un projet en tête ? Discutons-en.",
-            text: "Disponible pour des missions freelance, des collaborations ou simplement pour échanger autour d'un projet. N'hésitez pas à me contacter !",
+            title: "Ouvert aux opportunités",
+            desc: "En recherche d'un poste en développement web.",
+            text: "Je suis actuellement à la recherche d'un CDI ou d'une alternance en développement web fullstack. N'hésitez pas à me contacter pour échanger sur vos besoins !",
             phone: "Téléphone",
             location: {
                 label: "Localisation",
                 value: "Granada, Espagne"
             },
             cta: {
-                title: "Démarrons un projet 🚀",
-                desc: "Je suis ouvert aux opportunités freelance et aux collaborations. Envoyez-moi un email et je vous répondrai rapidement.",
+                title: "Vous recrutez ? 👋",
+                desc: "Développeur fullstack basé à Grenade, disponible rapidement. Envoyez-moi un email et je vous répondrai dans les plus brefs délais.",
                 email: "Envoyer un email",
                 cv: "Télécharger mon CV"
             }
@@ -188,7 +190,8 @@ const TRANSLATIONS = {
             frameworks: "Frameworks",
             cms: "CMS",
             devops: "DevOps",
-            methods: "Methods"
+            methods: "Methods",
+            ai: "AI & Tools"
         },
         projects: {
             label: "Projects",
@@ -196,9 +199,10 @@ const TRANSLATIONS = {
             desc: "A selection of projects representative of my expertise.",
             filter: {
                 all: "All",
-                front: "Front-end",
-                back: "Back-end",
-                fullstack: "Fullstack"
+                wordpress: "WordPress",
+                django: "Django / Python",
+                client: "Client projects",
+                training: "Training"
             },
             visit_link: "Visit site",
             source_link: "Source code",
@@ -213,8 +217,8 @@ const TRANSLATIONS = {
                 title: "Agency Projects — 36Pixels",
                 desc: "Creation and maintenance of WordPress sites for clients such as Freelance.com, Nutrilien and Viltier. Custom themes, WooCommerce, CI/CD."
             },
-            portfolio2: {
-                desc: "This portfolio! Vanilla HTML, CSS and JS. Zero framework, modern design, optimal performance and accessibility."
+            litrevu: {
+                desc: "Social network dedicated to book recommendations, developed during a training program. Reviews, review requests and subscriptions."
             }
         },
         parcours: {
@@ -246,7 +250,7 @@ const TRANSLATIONS = {
                 company: "Various organizations — Bordeaux",
                 items: "<ul><li>Design of educational projects</li><li>Team management and training</li><li>Educational activity coordination</li></ul>"
             },
-            edu1: { title: "Master's in Software Development" },
+            edu1: { title: "Master's in Software Development", desc: "Modern fullstack curriculum focused on Angular, Spring Boot, Java TDD, Agile methodology and integration of AI agents in the development workflow." },
             edu2: {
                 title: "Application Development",
                 desc: "Web Application Development (EQF level 6)"
@@ -268,17 +272,17 @@ const TRANSLATIONS = {
         },
         contact: {
             label: "Contact",
-            title: "Let's work together",
-            desc: "A project in mind? Let's talk.",
-            text: "Available for freelance missions, collaborations or simply to discuss a project. Feel free to reach out!",
+            title: "Open to opportunities",
+            desc: "Looking for a web development position.",
+            text: "I'm currently looking for a permanent or apprenticeship position in fullstack web development. Feel free to get in touch to discuss your needs!",
             phone: "Phone",
             location: {
                 label: "Location",
                 value: "Granada, Spain"
             },
             cta: {
-                title: "Let's start a project 🚀",
-                desc: "I'm open to freelance opportunities and collaborations. Send me an email and I'll get back to you quickly.",
+                title: "Hiring? 👋",
+                desc: "Fullstack developer based in Granada, available soon. Send me an email and I'll get back to you quickly.",
                 email: "Send an email",
                 cv: "Download my CV"
             }
@@ -332,7 +336,8 @@ const TRANSLATIONS = {
             frameworks: "Frameworks",
             cms: "CMS",
             devops: "DevOps",
-            methods: "Métodos"
+            methods: "Métodos",
+            ai: "IA & Herramientas"
         },
         projects: {
             label: "Proyectos",
@@ -340,9 +345,10 @@ const TRANSLATIONS = {
             desc: "Una selección de proyectos representativos de mi conocimiento.",
             filter: {
                 all: "Todos",
-                front: "Front-end",
-                back: "Back-end",
-                fullstack: "Fullstack"
+                wordpress: "WordPress",
+                django: "Django / Python",
+                client: "Proyectos cliente",
+                training: "Formación"
             },
             visit_link: "Ver el sitio",
             source_link: "Código fuente",
@@ -357,8 +363,8 @@ const TRANSLATIONS = {
                 title: "Proyectos Agencia 36Pixels",
                 desc: "Creación y mantenimiento de sitios WordPress para clientes como Freelance.com, Nutrilien y Viltier. Temas custom, WooCommerce, CI/CD."
             },
-            portfolio2: {
-                desc: "¡Este portfolio! HTML, CSS y JS vanilla. Cero frameworks, diseño moderno, rendimiento óptimo y accesibilidad."
+            litrevu: {
+                desc: "Red social dedicada a las recomendaciones de libros, desarrollada en formación. Críticas, solicitudes de crítica y suscripciones."
             }
         },
         parcours: {
@@ -390,7 +396,7 @@ const TRANSLATIONS = {
                 company: "Diversas estructuras — Bordeaux",
                 items: "<ul><li>Concepción de proyectos pedagógicos</li><li>Gestión y formación de equipos</li><li>Animación de actividades educativas</li></ul>"
             },
-            edu1: { title: "Máster en Programación y Desarrollo de Aplicaciones" },
+            edu1: { title: "Máster en Programación y Desarrollo de Aplicaciones", desc: "Formación centrada en el desarrollo fullstack moderno: Angular, Spring Boot, TDD en Java, metodología Ágil e integración de agentes IA en el flujo de desarrollo." },
             edu2: {
                 title: "Desarrollo de Aplicaciones",
                 desc: "Desarrollo de Aplicaciones Web (nivel EQF 6)"
@@ -412,17 +418,17 @@ const TRANSLATIONS = {
         },
         contact: {
             label: "Contacto",
-            title: "Trabajemos juntos",
-            desc: "¿Tienes un proyecto en mente? Hablemos.",
-            text: "Disponible para misiones freelance, colaboraciones o simplemente para intercambiar ideas sobre un proyecto. ¡No dude en contactarme!",
+            title: "Abierto a oportunidades",
+            desc: "En busca de un puesto en desarrollo web.",
+            text: "Actualmente busco un puesto fijo o en alternancia en desarrollo web fullstack. ¡No dude en contactarme para hablar de sus necesidades!",
             phone: "Teléfono",
             location: {
                 label: "Ubicación",
                 value: "Granada, España"
             },
             cta: {
-                title: "Empecemos un proyecto 🚀",
-                desc: "Estoy abierto a oportunidades freelance y colaboraciones. Envíame un correo y te responderé rápidamente.",
+                title: "¿Contratas? 👋",
+                desc: "Desarrollador fullstack con base en Granada, disponible rápidamente. Envíame un correo y te responderé cuanto antes.",
                 email: "Enviar un email",
                 cv: "Descargar mi CV"
             }
